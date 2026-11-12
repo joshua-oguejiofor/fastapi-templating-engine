@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>{% block title %}Email{% endblock %}</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color: red; padding: 20px;">
+
+  <div style="max-width: 500px; margin: auto; background: blue; padding: 20px; border-radius: 8px;">
+
+    <!-- Header shared by every email -->
+    <h2 style="color: #333;">My Learning App</h2>
+
+    <!-- Child templates fill this part in -->
+    {% block content %}
+    <p>This is the default content.</p>
+    {% endblock %}
+
+
+  </div>
+
+</body>
+</html>
